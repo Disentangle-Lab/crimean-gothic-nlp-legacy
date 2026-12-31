@@ -1,0 +1,13 @@
+{
+  "loaded_by_source": {
+    "busbecq_1589_epistola_iv": 101
+  },
+  "deduplication": {
+    "input_units": 101,
+    "kept_units": 101,
+    "duplicates_removed": 0,
+    "duplicates_removed_by_source": {}
+  },
+  "redistributable_units": 101,
+  "license_blocked_units_by_source": {}
+}

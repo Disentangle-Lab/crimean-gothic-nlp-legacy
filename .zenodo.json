@@ -1,0 +1,26 @@
+{
+  "title": "Crimean Gothic NLP Legacy (crim1255 / got): Complete Busbecq (1589) Microcorpus, East Germanic Morphological Segmenter, CLDF/Parquet Pipeline, and MBA Tokenization Probe",
+  "description": "Reproducible computational linguistics microcorpus for Crimean Gothic (East Germanic, Crimea; Glottocode: crim1255, ISO 639-3: got) verified against Ogier Ghiselin de Busbecq's Fourth Turkish Letter (1589) as critically edited by Richard Loewe (1896), preserving all attested words, numerals, short phrases, and the three-line cantilena across five immutable linguistic layers, CLDF v1.0, Parquet, and 5-tokenizer MBA probes.",
+  "upload_type": "dataset",
+  "license": "apache-2.0",
+  "creators": [
+    {
+      "name": "Contreras, Maria",
+      "affiliation": "Disentangle Lab"
+    }
+  ],
+  "keywords": [
+    "Crimean Gothic",
+    "crim1255",
+    "got",
+    "Busbecq 1589",
+    "East Germanic",
+    "Crimea",
+    "microcorpus",
+    "CLDF",
+    "Parquet",
+    "tokenization",
+    "Disentangle Lab"
+  ],
+  "version": "0.1.0"
+}

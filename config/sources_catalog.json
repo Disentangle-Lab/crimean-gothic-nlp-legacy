@@ -1,0 +1,55 @@
+{
+  "catalog_version": "1.0.0",
+  "language": {
+    "name": "Crimean Gothic",
+    "autonym": "Crimean Gothic (Gothi Taurici)",
+    "iso_639_3": "got (subsumed under Gothic; no separate ISO 639-3 code)",
+    "glottocode": "crim1255",
+    "family": "Indo-European > Germanic > East Germanic",
+    "region": "Crimean Peninsula (Taurica / Chersonesus Taurica)",
+    "status": "Extinct (late 18th century)"
+  },
+  "license_policy": {
+    "code_license": "Apache-2.0",
+    "default_text_layer_license": "Public Domain (Busbecq 1589 / Loewe 1896) / CC-BY-4.0 (Disentangle Lab curation)",
+    "derived_annotation_license": "CC-BY-4.0 (Disentangle Lab)",
+    "layer_separation_rule": "Separate text/transliteration/normalization layers ('text' config) from annotation layers ('annotations' config) joined by unit_id.",
+    "redistribution_rule": "Only sources with redistribution_allowed=true after independent verification of BOTH original text_license and digital annotation_license may be exported to public CLDF/Parquet bundles."
+  },
+  "sources": {
+    "busbecq_1589_epistola_iv": {
+      "source_id": "busbecq_1589_epistola_iv",
+      "title": "Legationis Turcicae Epistolae Quatuor — Epistola IV (Ogier Ghiselin de Busbecq, 1589; ed. Richard Loewe 1896, pp. 128-130)",
+      "citation": "Busbecq, Ogier Ghiselin de (1589). Legationis Turcicae Epistolae Quatuor (Epistola IV, dated Frankfurt 16 Dec 1562). Paris: Gilles Beys. Critically reproduced in Loewe, Richard (1896), Die Reste der Germanen am Schwarzen Meere, pp. 128-130. Halle: Max Niemeyer.",
+      "dialect": "crimean_gothic",
+      "dialects_included": ["crimean_gothic"],
+      "period": "1560-1589",
+      "script_original": "latin",
+      "orthography_system": "busbecq_1589_latin",
+      "text_license": "Public Domain (published 1589; Busbecq d. 1592; Loewe 1896 edition)",
+      "annotation_license": "CC-BY-4.0 (Disentangle Lab)",
+      "redistribution_allowed": true,
+      "license_verified": true,
+      "license_verified_date": "2026-12-31",
+      "provenance_url": "https://archive.org/details/dierestedergerm00loewgoog",
+      "notes": "Complete surviving microcorpus of Crimean Gothic: 40 Germanic-cognate words (nostratia), 27 non-congruentia words & short clauses, 18 numerals (1-1000), and the 3-line Crimean Gothic cantilena."
+    },
+    "stearns_1978_crimean_gothic": {
+      "source_id": "stearns_1978_crimean_gothic",
+      "title": "Crimean Gothic: Analysis and Etymology of the Corpus (MacDonald Stearns, Jr., 1978)",
+      "citation": "Stearns, MacDonald, Jr. (1978). Crimean Gothic: Analysis and Etymology of the Corpus. Saratoga, CA: Anma Libri (Studia Linguistica et Philologica 6).",
+      "dialect": "crimean_gothic",
+      "dialects_included": ["crimean_gothic"],
+      "period": "1978",
+      "script_original": "latin",
+      "orthography_system": "busbecq_1589_latin",
+      "text_license": "IN COPYRIGHT (Anma Libri, 1978 — NOT Public Domain)",
+      "annotation_license": "All Rights Reserved",
+      "redistribution_allowed": false,
+      "license_verified": true,
+      "license_verified_date": "2026-12-31",
+      "provenance_url": "https://search.worldcat.org/title/4492030",
+      "notes": "PERMANENTLY BLOCKED by LicenseGate: modern scholarly monograph under copyright."
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "language": "Crimean Gothic (Glottocode: crim1255, ISO 639-3: got)",
+  "notes": "Versioned deterministic Unicode NFC orthography normalization rules for Busbecq (1589). Layer 1 (text_original) is NEVER modified.",
+  "global_pre_rules": [
+    {
+      "id": "pre_ligature_ae",
+      "pattern": "æ",
+      "replacement": "ae",
+      "description": "Expand Latin ligature æ to ae in normalized surface form"
+    },
+    {
+      "id": "pre_collapse_ws",
+      "pattern": "\\s+",
+      "replacement": " ",
+      "description": "Collapse repeated whitespace"
+    }
+  ],
+  "source_rules": {
+    "busbecq_1589_latin": [
+      {
+        "id": "busbecq_strip_edge_punct",
+        "pattern": "^[.,;:!?\"()\\[\\]]+|[.,;:!?\"()\\[\\]]+$",
+        "replacement": "",
+        "description": "Strip leading and trailing punctuation"
+      }
+    ]
+  },
+  "global_post_rules": [
+    {
+      "id": "post_collapse_ws",
+      "pattern": "\\s+",
+      "replacement": " ",
+      "description": "Final whitespace collapse"
+    },
+    {
+      "id": "post_strip_ws",
+      "pattern": "^\\s+|\\s+$",
+      "replacement": "",
+      "description": "Trim leading and trailing spaces"
+    }
+  ]
+}

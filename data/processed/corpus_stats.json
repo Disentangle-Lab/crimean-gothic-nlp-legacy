@@ -1,0 +1,48 @@
+{
+  "corpus_version": "0.1.0",
+  "language": "Crimean Gothic (crim1255 / got)",
+  "microcorpus_note": "Complete surviving Busbecq (1589) corpus (~100 units); statistical BPE sweep is degenerate/descriptive only.",
+  "redistributable_only": true,
+  "total_units": 101,
+  "total_documents": 4,
+  "single_word_units": 93,
+  "unique_word_types_total": 93,
+  "units_by_source": {
+    "busbecq_1589_epistola_iv": 101
+  },
+  "units_by_type": {
+    "word": 93,
+    "phrase": 1,
+    "clause": 4,
+    "verse_line": 3
+  },
+  "dialects": {
+    "crimean_gothic": {
+      "units": 101,
+      "documents": 4,
+      "unique_word_types": 93,
+      "unit_types": {
+        "word": 93,
+        "phrase": 1,
+        "clause": 4,
+        "verse_line": 3
+      },
+      "sections": {
+        "nostratia": 44,
+        "non_congruentia": 27,
+        "numerals": 18,
+        "cantilena": 12
+      },
+      "train_docs": 3,
+      "test_docs": 1
+    }
+  },
+  "morph_audit": {
+    "single_word_units": 93,
+    "exact_surface_match": 93,
+    "mismatches": 0,
+    "clitic_boundaries_total": 0,
+    "affix_boundaries_total": 45,
+    "mismatch_examples": []
+  }
+}

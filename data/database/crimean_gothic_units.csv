@@ -1,0 +1,102 @@
+id,source_id,doc_id,line_num,dialect,period,script_original,text_original,text_translit,text_norm,morph_seg,gloss,gloss_status,boundary_gold_level,gloss_latin,section,unit_type,confidence,rules_version
+CRG-BUSBECQ-0001,busbecq_1589_epistola_iv,busbecq_1589_nostratia,1,crimean_gothic,1560-1589,latin,tho,tho,tho,tho,the (article),attested,full_gold,articulus,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0002,busbecq_1589_epistola_iv,busbecq_1589_nostratia,2,crimean_gothic,1560-1589,latin,the,the,the,the,the (article),attested,full_gold,articulus,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0003,busbecq_1589_epistola_iv,busbecq_1589_nostratia,3,crimean_gothic,1560-1589,latin,Broe,Broe,broe,broe,bread,attested,full_gold,Panis,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0004,busbecq_1589_epistola_iv,busbecq_1589_nostratia,4,crimean_gothic,1560-1589,latin,Plut,Plut,plut,plut,blood,attested,full_gold,Sanguis,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0005,busbecq_1589_epistola_iv,busbecq_1589_nostratia,5,crimean_gothic,1560-1589,latin,Stul,Stul,stul,stul,seat / stool,attested,full_gold,Sedes,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0006,busbecq_1589_epistola_iv,busbecq_1589_nostratia,6,crimean_gothic,1560-1589,latin,Hus,Hus,hus,hus,house,attested,full_gold,Domus,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0007,busbecq_1589_epistola_iv,busbecq_1589_nostratia,7,crimean_gothic,1560-1589,latin,Wingart,Wingart,wingart,win-gart,vine / vineyard,attested,full_gold,Vitis,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0008,busbecq_1589_epistola_iv,busbecq_1589_nostratia,8,crimean_gothic,1560-1589,latin,Reghen,Reghen,reghen,reghen,rain,attested,full_gold,Pluvia,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0009,busbecq_1589_epistola_iv,busbecq_1589_nostratia,9,crimean_gothic,1560-1589,latin,Bruder,Bruder,bruder,brud-er,brother,attested,full_gold,Frater,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0010,busbecq_1589_epistola_iv,busbecq_1589_nostratia,10,crimean_gothic,1560-1589,latin,Schuuester,Schuuester,schuuester,schuues-ter,sister,attested,full_gold,Soror,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0011,busbecq_1589_epistola_iv,busbecq_1589_nostratia,11,crimean_gothic,1560-1589,latin,Alt,Alt,alt,alt,old,attested,full_gold,Senex,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0012,busbecq_1589_epistola_iv,busbecq_1589_nostratia,12,crimean_gothic,1560-1589,latin,Wintch,Wintch,wintch,wintch,wind,attested,full_gold,Ventus,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0013,busbecq_1589_epistola_iv,busbecq_1589_nostratia,13,crimean_gothic,1560-1589,latin,Siluir,Siluir,siluir,siluir,silver,attested,full_gold,Argentum,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0014,busbecq_1589_epistola_iv,busbecq_1589_nostratia,14,crimean_gothic,1560-1589,latin,Goltz,Goltz,goltz,goltz,gold,attested,full_gold,Aurum,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0015,busbecq_1589_epistola_iv,busbecq_1589_nostratia,15,crimean_gothic,1560-1589,latin,Kor,Kor,kor,kor,wheat / grain,attested,full_gold,Triticum,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0016,busbecq_1589_epistola_iv,busbecq_1589_nostratia,16,crimean_gothic,1560-1589,latin,Salt,Salt,salt,salt,salt,attested,full_gold,Sal,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0017,busbecq_1589_epistola_iv,busbecq_1589_nostratia,17,crimean_gothic,1560-1589,latin,Fisct,Fisct,fisct,fisct,fish,attested,full_gold,Piscis,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0018,busbecq_1589_epistola_iv,busbecq_1589_nostratia,18,crimean_gothic,1560-1589,latin,Hoef,Hoef,hoef,hoef,head,attested,full_gold,Caput,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0019,busbecq_1589_epistola_iv,busbecq_1589_nostratia,19,crimean_gothic,1560-1589,latin,Thurn,Thurn,thurn,thurn,door / gate,attested,full_gold,Porta,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0020,busbecq_1589_epistola_iv,busbecq_1589_nostratia,20,crimean_gothic,1560-1589,latin,Stern,Stern,stern,stern,star,attested,full_gold,Stella,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0021,busbecq_1589_epistola_iv,busbecq_1589_nostratia,21,crimean_gothic,1560-1589,latin,Sune,Sune,sune,sun-e,sun,attested,full_gold,Sol,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0022,busbecq_1589_epistola_iv,busbecq_1589_nostratia,22,crimean_gothic,1560-1589,latin,Mine,Mine,mine,min-e,moon,attested,full_gold,Luna,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0023,busbecq_1589_epistola_iv,busbecq_1589_nostratia,23,crimean_gothic,1560-1589,latin,Tag,Tag,tag,tag,day,attested,full_gold,Dies,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0024,busbecq_1589_epistola_iv,busbecq_1589_nostratia,24,crimean_gothic,1560-1589,latin,Oeghene,Oeghene,oeghene,oeghen-e,eyes,attested,full_gold,Oculi,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0025,busbecq_1589_epistola_iv,busbecq_1589_nostratia,25,crimean_gothic,1560-1589,latin,Bars,Bars,bars,bars,beard,attested,full_gold,Barba,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0026,busbecq_1589_epistola_iv,busbecq_1589_nostratia,26,crimean_gothic,1560-1589,latin,Handa,Handa,handa,hand-a,hand,attested,full_gold,Manus,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0027,busbecq_1589_epistola_iv,busbecq_1589_nostratia,27,crimean_gothic,1560-1589,latin,Boga,Boga,boga,bog-a,bow,attested,full_gold,Arcus,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0028,busbecq_1589_epistola_iv,busbecq_1589_nostratia,28,crimean_gothic,1560-1589,latin,Miera,Miera,miera,mier-a,ant,attested,full_gold,Formica,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0029,busbecq_1589_epistola_iv,busbecq_1589_nostratia,29,crimean_gothic,1560-1589,latin,Rinck,Rinck,rinck,rinck,ring,attested,full_gold,Annulus,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0030,busbecq_1589_epistola_iv,busbecq_1589_nostratia,30,crimean_gothic,1560-1589,latin,Ringo,Ringo,ringo,ring-o,ring (variant),attested,full_gold,Annulus,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0031,busbecq_1589_epistola_iv,busbecq_1589_nostratia,31,crimean_gothic,1560-1589,latin,Brunna,Brunna,brunna,brunn-a,spring / well,attested,full_gold,Fons,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0032,busbecq_1589_epistola_iv,busbecq_1589_nostratia,32,crimean_gothic,1560-1589,latin,Waghen,Waghen,waghen,waghen,wagon / cart,attested,full_gold,Currus,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0033,busbecq_1589_epistola_iv,busbecq_1589_nostratia,33,crimean_gothic,1560-1589,latin,Apel,Apel,apel,apel,apple,attested,full_gold,Pomum,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0034,busbecq_1589_epistola_iv,busbecq_1589_nostratia,34,crimean_gothic,1560-1589,latin,Schieten,Schieten,schieten,schiet-en,to shoot an arrow,attested,full_gold,Mittere sagittam,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0035,busbecq_1589_epistola_iv,busbecq_1589_nostratia,35,crimean_gothic,1560-1589,latin,Schlipen,Schlipen,schlipen,schlip-en,to sleep,attested,full_gold,Dormire,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0036,busbecq_1589_epistola_iv,busbecq_1589_nostratia,36,crimean_gothic,1560-1589,latin,Kommen,Kommen,kommen,komm-en,to come,attested,full_gold,Venire,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0037,busbecq_1589_epistola_iv,busbecq_1589_nostratia,37,crimean_gothic,1560-1589,latin,Singhen,Singhen,singhen,singh-en,to sing,attested,full_gold,Canere,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0038,busbecq_1589_epistola_iv,busbecq_1589_nostratia,38,crimean_gothic,1560-1589,latin,Lachen,Lachen,lachen,lach-en,to laugh,attested,full_gold,Ridere,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0039,busbecq_1589_epistola_iv,busbecq_1589_nostratia,39,crimean_gothic,1560-1589,latin,Criten,Criten,criten,crit-en,to weep / cry,attested,full_gold,Flere,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0040,busbecq_1589_epistola_iv,busbecq_1589_nostratia,40,crimean_gothic,1560-1589,latin,Geen,Geen,geen,ge-en,to go,attested,full_gold,Ire,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0041,busbecq_1589_epistola_iv,busbecq_1589_nostratia,41,crimean_gothic,1560-1589,latin,Breen,Breen,breen,bre-en,to roast,attested,full_gold,Assare,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0042,busbecq_1589_epistola_iv,busbecq_1589_nostratia,42,crimean_gothic,1560-1589,latin,Schuualth,Schuualth,schuualth,schuual-th,death,attested,full_gold,Mors,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0043,busbecq_1589_epistola_iv,busbecq_1589_nostratia,43,crimean_gothic,1560-1589,latin,Knauen,Knauen,knauen,knau-en,good,attested,full_gold,Bonum,nostratia,word,high,1.0.0
+CRG-BUSBECQ-0044,busbecq_1589_epistola_iv,busbecq_1589_nostratia,44,crimean_gothic,1560-1589,latin,Knauen tag,Knauen tag,knauen tag,,good day,attested,unsegmented,Bonus dies,nostratia,phrase,high,1.0.0
+CRG-BUSBECQ-0045,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,1,crimean_gothic,1560-1589,latin,Iel,Iel,iel,iel,life or health,attested,full_gold,Vita sive sanitas,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0046,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,2,crimean_gothic,1560-1589,latin,Ieltsch,Ieltsch,ieltsch,iel-tsch,alive or healthy,attested,full_gold,Vivus sive sanus,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0047,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,3,crimean_gothic,1560-1589,latin,Iel vburt,Iel vburt,iel vburt,,may it be well,attested,unsegmented,Sit sanum,non_congruentia,clause,high,1.0.0
+CRG-BUSBECQ-0048,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,4,crimean_gothic,1560-1589,latin,Marzus,Marzus,marzus,marz-us,wedding,attested,full_gold,Nuptiae,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0049,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,5,crimean_gothic,1560-1589,latin,Schuos,Schuos,schuos,schuos,bride,attested,full_gold,Sponsa,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0050,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,6,crimean_gothic,1560-1589,latin,Statz,Statz,statz,statz,earth / land,attested,full_gold,Terra,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0051,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,7,crimean_gothic,1560-1589,latin,Ada,Ada,ada,ad-a,egg,attested,full_gold,Ovum,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0052,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,8,crimean_gothic,1560-1589,latin,Ano,Ano,ano,an-o,hen,attested,full_gold,Gallina,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0053,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,9,crimean_gothic,1560-1589,latin,Telich,Telich,telich,tel-ich,foolish,attested,full_gold,Stultus,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0054,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,10,crimean_gothic,1560-1589,latin,Stap,Stap,stap,stap,goat,attested,full_gold,Capra,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0055,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,11,crimean_gothic,1560-1589,latin,Gadeltha,Gadeltha,gadeltha,gadel-tha,beautiful,attested,full_gold,Pulchrum,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0056,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,12,crimean_gothic,1560-1589,latin,Atochta,Atochta,atochta,atoch-ta,bad / evil,attested,full_gold,Malum,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0057,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,13,crimean_gothic,1560-1589,latin,Wichtgata,Wichtgata,wichtgata,wicht-gata,white,attested,full_gold,Album,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0058,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,14,crimean_gothic,1560-1589,latin,Mycha,Mycha,mycha,mych-a,sword,attested,full_gold,Ensis,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0059,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,15,crimean_gothic,1560-1589,latin,Baar,Baar,baar,baar,boy,attested,full_gold,Puer,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0060,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,16,crimean_gothic,1560-1589,latin,Ael,Ael,ael,ael,stone,attested,full_gold,Lapis,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0061,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,17,crimean_gothic,1560-1589,latin,Menus,Menus,menus,men-us,flesh / meat,attested,full_gold,Caro,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0062,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,18,crimean_gothic,1560-1589,latin,Rintsch,Rintsch,rintsch,rintsch,mountain,attested,full_gold,Mons,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0063,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,19,crimean_gothic,1560-1589,latin,Fers,Fers,fers,fers,man,attested,full_gold,Vir,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0064,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,20,crimean_gothic,1560-1589,latin,Lista,Lista,lista,list-a,too little,attested,full_gold,Parum,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0065,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,21,crimean_gothic,1560-1589,latin,Schediit,Schediit,schediit,schediit,light,attested,full_gold,Lux,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0066,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,22,crimean_gothic,1560-1589,latin,Borrotsch,Borrotsch,borrotsch,borrotsch,will / wish,attested,full_gold,Voluntas,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0067,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,23,crimean_gothic,1560-1589,latin,Cadariou,Cadariou,cadariou,cadariou,soldier,attested,full_gold,Miles,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0068,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,24,crimean_gothic,1560-1589,latin,Kilemschkop,Kilemschkop,kilemschkop,kilem-schkop,drink up the cup,attested,full_gold,Ebibe calicem,non_congruentia,word,high,1.0.0
+CRG-BUSBECQ-0069,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,25,crimean_gothic,1560-1589,latin,Tzo warthata,Tzo warthata,tzo warthata,,thou didst,attested,unsegmented,Tu fecisti,non_congruentia,clause,high,1.0.0
+CRG-BUSBECQ-0070,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,26,crimean_gothic,1560-1589,latin,Ies varthata,Ies varthata,ies varthata,,he did,attested,unsegmented,Ille fecit,non_congruentia,clause,high,1.0.0
+CRG-BUSBECQ-0071,busbecq_1589_epistola_iv,busbecq_1589_non_congruentia,27,crimean_gothic,1560-1589,latin,Ich malthata,Ich malthata,ich malthata,,I say,attested,unsegmented,Ego dico,non_congruentia,clause,high,1.0.0
+CRG-BUSBECQ-0072,busbecq_1589_epistola_iv,busbecq_1589_numerals,1,crimean_gothic,1560-1589,latin,Ita,Ita,ita,ita,one (1),attested,full_gold,Unus (1),numerals,word,high,1.0.0
+CRG-BUSBECQ-0073,busbecq_1589_epistola_iv,busbecq_1589_numerals,2,crimean_gothic,1560-1589,latin,tua,tua,tua,tua,two (2),attested,full_gold,Duo (2),numerals,word,high,1.0.0
+CRG-BUSBECQ-0074,busbecq_1589_epistola_iv,busbecq_1589_numerals,3,crimean_gothic,1560-1589,latin,tria,tria,tria,tria,three (3),attested,full_gold,Tres (3),numerals,word,high,1.0.0
+CRG-BUSBECQ-0075,busbecq_1589_epistola_iv,busbecq_1589_numerals,4,crimean_gothic,1560-1589,latin,fyder,fyder,fyder,fyder,four (4),attested,full_gold,Quattuor (4),numerals,word,high,1.0.0
+CRG-BUSBECQ-0076,busbecq_1589_epistola_iv,busbecq_1589_numerals,5,crimean_gothic,1560-1589,latin,fyuf,fyuf,fyuf,fyuf,five (5),attested,full_gold,Quinque (5),numerals,word,high,1.0.0
+CRG-BUSBECQ-0077,busbecq_1589_epistola_iv,busbecq_1589_numerals,6,crimean_gothic,1560-1589,latin,seis,seis,seis,seis,six (6),attested,full_gold,Sex (6),numerals,word,high,1.0.0
+CRG-BUSBECQ-0078,busbecq_1589_epistola_iv,busbecq_1589_numerals,7,crimean_gothic,1560-1589,latin,sevene,sevene,sevene,seven-e,seven (7),attested,full_gold,Septem (7),numerals,word,high,1.0.0
+CRG-BUSBECQ-0079,busbecq_1589_epistola_iv,busbecq_1589_numerals,8,crimean_gothic,1560-1589,latin,athe,athe,athe,ath-e,eight (8),attested,full_gold,Octo (8),numerals,word,high,1.0.0
+CRG-BUSBECQ-0080,busbecq_1589_epistola_iv,busbecq_1589_numerals,9,crimean_gothic,1560-1589,latin,nyne,nyne,nyne,nyn-e,nine (9),attested,full_gold,Novem (9),numerals,word,high,1.0.0
+CRG-BUSBECQ-0081,busbecq_1589_epistola_iv,busbecq_1589_numerals,10,crimean_gothic,1560-1589,latin,thiine,thiine,thiine,thiin-e,ten (10),attested,full_gold,Decem (10),numerals,word,high,1.0.0
+CRG-BUSBECQ-0082,busbecq_1589_epistola_iv,busbecq_1589_numerals,11,crimean_gothic,1560-1589,latin,thiinita,thiinita,thiinita,thiin-ita,eleven (11),attested,full_gold,Undecim (11),numerals,word,high,1.0.0
+CRG-BUSBECQ-0083,busbecq_1589_epistola_iv,busbecq_1589_numerals,12,crimean_gothic,1560-1589,latin,thunetua,thunetua,thunetua,thune-tua,twelve (12),attested,full_gold,Duodecim (12),numerals,word,high,1.0.0
+CRG-BUSBECQ-0084,busbecq_1589_epistola_iv,busbecq_1589_numerals,13,crimean_gothic,1560-1589,latin,thunetria,thunetria,thunetria,thune-tria,thirteen (13),attested,full_gold,Tredecim (13),numerals,word,high,1.0.0
+CRG-BUSBECQ-0085,busbecq_1589_epistola_iv,busbecq_1589_numerals,14,crimean_gothic,1560-1589,latin,stega,stega,stega,steg-a,twenty (20),attested,full_gold,Viginti (20),numerals,word,high,1.0.0
+CRG-BUSBECQ-0086,busbecq_1589_epistola_iv,busbecq_1589_numerals,15,crimean_gothic,1560-1589,latin,treithyen,treithyen,treithyen,trei-thyen,thirty (30),attested,full_gold,Triginta (30),numerals,word,high,1.0.0
+CRG-BUSBECQ-0087,busbecq_1589_epistola_iv,busbecq_1589_numerals,16,crimean_gothic,1560-1589,latin,furdeithien,furdeithien,furdeithien,furdei-thien,forty (40),attested,full_gold,Quadraginta (40),numerals,word,high,1.0.0
+CRG-BUSBECQ-0088,busbecq_1589_epistola_iv,busbecq_1589_numerals,17,crimean_gothic,1560-1589,latin,sada,sada,sada,sada,hundred (100),attested,full_gold,Centum (100),numerals,word,high,1.0.0
+CRG-BUSBECQ-0089,busbecq_1589_epistola_iv,busbecq_1589_numerals,18,crimean_gothic,1560-1589,latin,hazer,hazer,hazer,hazer,thousand (1000),attested,full_gold,Mille (1000),numerals,word,high,1.0.0
+CRG-BUSBECQ-0090,busbecq_1589_epistola_iv,busbecq_1589_cantilena,1,crimean_gothic,1560-1589,latin,Wara wara ingdolou,Wara wara ingdolou,wara wara ingdolou,,Cantilena line 1 (untranslated),unverified,unsegmented,Cantilena line 1 (untranslated by Busbecq),cantilena,verse_line,medium,1.0.0
+CRG-BUSBECQ-0091,busbecq_1589_epistola_iv,busbecq_1589_cantilena,2,crimean_gothic,1560-1589,latin,Scu te gira Galtzou,Scu te gira Galtzou,scu te gira galtzou,,Cantilena line 2 (untranslated),unverified,unsegmented,Cantilena line 2 (untranslated by Busbecq),cantilena,verse_line,medium,1.0.0
+CRG-BUSBECQ-0092,busbecq_1589_epistola_iv,busbecq_1589_cantilena,3,crimean_gothic,1560-1589,latin,Hæmisclep dorbiza ea,Hæmisclep dorbiza ea,haemisclep dorbiza ea,,Cantilena line 3 (untranslated),unverified,unsegmented,Cantilena line 3 (untranslated by Busbecq),cantilena,verse_line,medium,1.0.0
+CRG-BUSBECQ-0093,busbecq_1589_epistola_iv,busbecq_1589_cantilena,4,crimean_gothic,1560-1589,latin,wara,wara,wara,wara,untranslated (cantilena),unverified,full_gold,Cantilena token,cantilena,word,medium,1.0.0
+CRG-BUSBECQ-0094,busbecq_1589_epistola_iv,busbecq_1589_cantilena,5,crimean_gothic,1560-1589,latin,ingdolou,ingdolou,ingdolou,ingdolou,untranslated (cantilena),unverified,full_gold,Cantilena token,cantilena,word,medium,1.0.0
+CRG-BUSBECQ-0095,busbecq_1589_epistola_iv,busbecq_1589_cantilena,6,crimean_gothic,1560-1589,latin,scu,scu,scu,scu,untranslated (cantilena),unverified,full_gold,Cantilena token,cantilena,word,medium,1.0.0
+CRG-BUSBECQ-0096,busbecq_1589_epistola_iv,busbecq_1589_cantilena,7,crimean_gothic,1560-1589,latin,gira,gira,gira,gira,untranslated (cantilena),unverified,full_gold,Cantilena token,cantilena,word,medium,1.0.0
+CRG-BUSBECQ-0097,busbecq_1589_epistola_iv,busbecq_1589_cantilena,8,crimean_gothic,1560-1589,latin,Galtzou,Galtzou,galtzou,galtzou,untranslated (cantilena),unverified,full_gold,Cantilena token,cantilena,word,medium,1.0.0
+CRG-BUSBECQ-0098,busbecq_1589_epistola_iv,busbecq_1589_cantilena,9,crimean_gothic,1560-1589,latin,Hæmisclep,Hæmisclep,haemisclep,haemisclep,untranslated (cantilena),unverified,full_gold,Cantilena token,cantilena,word,medium,1.0.0
+CRG-BUSBECQ-0099,busbecq_1589_epistola_iv,busbecq_1589_cantilena,10,crimean_gothic,1560-1589,latin,dorbiza,dorbiza,dorbiza,dorbiza,untranslated (cantilena),unverified,full_gold,Cantilena token,cantilena,word,medium,1.0.0
+CRG-BUSBECQ-0100,busbecq_1589_epistola_iv,busbecq_1589_cantilena,11,crimean_gothic,1560-1589,latin,warthata,warthata,warthata,wartha-ta,didst (2sg/3sg pret.),attested,full_gold,fecisti (from Tzo warthata),cantilena,word,medium,1.0.0
+CRG-BUSBECQ-0101,busbecq_1589_epistola_iv,busbecq_1589_cantilena,12,crimean_gothic,1560-1589,latin,malthata,malthata,malthata,maltha-ta,say / spoke,attested,full_gold,dico (from Ich malthata),cantilena,word,medium,1.0.0
